@@ -1,0 +1,44 @@
+{{ define "page/home" }}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {{template "part/css_cdn" .}}
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <title>Index</title>
+</head>
+
+<body>
+    {{template "part/header" .}}
+    <div class="chat-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h5>Histórico</h5>
+            <ul class="list-unstyled">
+                <li><a href="#" class="text-decoration-none">Conversa 1</a></li>
+                <li><a href="#" class="text-decoration-none">Conversa 2</a></li>
+                <li><a href="#" class="text-decoration-none">Nova conversa</a></li>
+            </ul>
+        </div>
+
+        <!-- Chat area -->
+        <div class="chat-area">
+            <div class="chat-messages">
+            </div>
+            <div class="chat-input">
+                <form id="chat-form" class="d-flex">
+                    <input id="chat-input" name="message" type="text" class="form-control me-2"
+                        placeholder="Digite sua mensagem..." />
+                    <button class="btn btn-primary" type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    {{template "part/footer" .}}
+    {{template "part/js_cdn" .}}
+</body>
+
+</html>
+{{end}}
